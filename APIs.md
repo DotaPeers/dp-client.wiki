@@ -1,4 +1,4 @@
-[OpenDotaAPI]: https://docs.opendota.com/
+# [OpenDotaAPI](https://docs.opendota.com/)
 
 - no API key needed
 - 1 call per second
