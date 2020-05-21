@@ -4,4 +4,8 @@
 
 Target of this project is to automatically create a network graph visualising the social network of a given Dota player.
 
-For the APIs used in this project please see [[APIs]]
+## Navigation
+
+For the **APIs** used in this project please see [[APIs]]
+
+For **open tasks** please see [[To Do]]
