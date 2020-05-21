@@ -9,15 +9,15 @@
 
 - Currently in use, to be replaced by Steam Web API
 
-[/players/{account_id}](/players/{account_id})
+/players/{account_id}
 
 ## [Peers of a player](https://docs.opendota.com/#tag/players%2Fpaths%2F~1players~1%7Baccount_id%7D~1peers%2Fget)
 
-[/players/{account_id}/peers](/players/{account_id}/peers)
+/players/{account_id}/peers
 
 ## [Pros played with](https://docs.opendota.com/#tag/players%2Fpaths%2F~1players~1%7Baccount_id%7D~1pros%2Fget)
 
-[/players/{account_id}/pros](/players/{account_id}/pros)
+/players/{account_id}/pros
 
 
 
