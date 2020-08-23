@@ -7,5 +7,3 @@ Target of this project is to automatically create a network graph visualising th
 ## Navigation
 
 For the **APIs** used in this project please see [[APIs]]
-
-For **open tasks** please see [[To Do]]
